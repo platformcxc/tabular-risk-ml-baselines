@@ -1,5 +1,7 @@
 # Tabular Risk ML Baselines
 
+[![CI](https://github.com/platformcxc/tabular-risk-ml-baselines/actions/workflows/ci.yml/badge.svg)](https://github.com/platformcxc/tabular-risk-ml-baselines/actions/workflows/ci.yml)
+
 一个无第三方运行时依赖的风控数据基线示例，使用完全合成的 CSV 数据演示字段质检、词表重合口径、规则基线、Bernoulli Naive Bayes 对照和分类指标报告。
 
 > 数据、词表和字段均为人工构造，不包含真实用户、处罚记录、内部词表、业务规则或线上指标。
