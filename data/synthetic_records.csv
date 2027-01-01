@@ -1,0 +1,25 @@
+id,split,language,label,note,account_age_days,message_count,has_external_link,verified
+s-train-001,train,zh,risk,"检测到重复推广话术和外部链接",3,86,1,0
+s-train-002,train,zh,risk,"批量营销模板并引导至外部渠道",7,120,1,0
+s-train-003,train,en,risk,"bulk-template messages with a promo-link",12,64,1,0
+s-train-004,train,en,risk,"suspicious-offer moved to an external-channel",1,95,1,0
+s-train-005,train,id,risk,"pesan promosi berulang dan tautan eksternal",5,73,1,0
+s-train-006,train,id,risk,"bulk-template dengan suspicious-offer",18,58,1,0
+s-train-007,train,zh,benign,"用户咨询账号设置和通知关闭方式",420,12,0,1
+s-train-008,train,zh,benign,"正常交流周末活动安排，无推广内容",365,24,0,1
+s-train-009,train,en,benign,"The user asked how to export a report.",210,8,0,1
+s-train-010,train,en,benign,"Discussion about study schedule and project notes.",180,19,0,1
+s-train-011,train,id,benign,"Pengguna bertanya tentang pengaturan privasi.",300,6,0,1
+s-train-012,train,id,benign,"Percakapan normal tentang jadwal kelas.",260,15,0,1
+s-train-013,train,zh,risk,"新账号短时间发送相同营销内容",9,140,0,0
+s-train-014,train,en,risk,"High volume messages and repeated promo-link text",20,110,1,0
+s-train-015,train,zh,benign,"老用户分享学习资料，消息较多但无外部链接",500,60,0,1
+s-train-016,train,en,benign,"Verified account discussing a community event.",600,30,0,1
+s-test-001,test,zh,risk,"重复推广并包含可疑优惠链接",6,90,1,0
+s-test-002,test,en,risk,"Repeated bulk-template and external-channel wording",11,77,1,0
+s-test-003,test,id,risk,"Pesan massal dengan promo-link",4,88,1,0
+s-test-004,test,zh,benign,"询问如何修改邮箱和隐私设置",390,10,0,1
+s-test-005,test,en,benign,"Normal conversation about a data analysis assignment.",240,22,0,1
+s-test-006,test,id,benign,"Pengguna meminta bantuan ekspor laporan.",330,9,0,1
+s-test-007,test,zh,risk,"短时间发送大量相似消息，互动关系异常",15,130,0,0
+s-test-008,test,en,benign,"New account but only asked one support question.",2,1,0,0

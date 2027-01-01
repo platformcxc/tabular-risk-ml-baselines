@@ -1,0 +1,9 @@
+# 合成示例词表；每行一个词串，# 开头为注释
+promo-link
+external-channel
+bulk-template
+suspicious-offer
+重复推广
+外部链接
+批量营销
+可疑优惠
